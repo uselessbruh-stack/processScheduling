@@ -7,6 +7,8 @@ An interactive educational dashboard to visualize and understand CPU scheduling 
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.1-38B2AC?logo=tailwindcss)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
+![CPU Scheduling Simulator preview](./preview.png)
+
 ---
 
 ## ✨ Features
